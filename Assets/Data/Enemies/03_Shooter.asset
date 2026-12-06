@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19a351962e053054d973c68d56dedf6d, type: 3}
+  m_Name: 03_Shooter
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  displayName: "\u0421\u0442\u0440\u0435\u043B\u044F\u044E\u0449\u0438\u0439"
+  sprite: {fileID: 0}
+  color: {r: 0.3, g: 0.6, b: 1, a: 1}
+  scale: 1
+  maxHealth: 200
+  damage: 50
+  moveSpeed: 6
+  attackCooldown: 2
+  physicalResist: 0.3
+  magicalResist: 0
+  attackKind: 3
+  damageType: 0
+  attackRange: 8
+  areaRadius: 2
+  arcAngle: 90
+  projectileSpeed: 9
+  preferredDistance: 6
+  retreatDistance: 3
+  summonData: {fileID: 0}
+  summonCount: 4
+  maxAliveSummons: 8
+  pointCost: 3
+  quotaReward: 125

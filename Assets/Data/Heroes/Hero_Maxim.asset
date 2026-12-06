@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 350db36b5a837bf418e0b909857cfe30, type: 3}
+  m_Name: Hero_Maxim
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  displayName: "\u041C\u0430\u043A\u0441\u0438\u043C"
+  portrait: {fileID: 0}
+  attackType: 0
+  role: 
+  description: 
+  maxHealth: 300
+  damage: 60
+  attackCooldown: 1
+  moveSpeed: 9
+  physicalResist: 0
+  magicalResist: 0.5
+  regenIntervalSeconds: 0
+  regenPercentOfMax: 0
