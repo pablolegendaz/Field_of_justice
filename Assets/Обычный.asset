@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19a351962e053054d973c68d56dedf6d, type: 3}
+  m_Name: "\u041E\u0431\u044B\u0447\u043D\u044B\u0439"
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  displayName: "\u041E\u0431\u044B\u0447\u043D\u044B\u0439"
+  sprite: {fileID: 0}
+  color: {r: 1, g: 1, b: 1, a: 1}
+  scale: 1
+  maxHealth: 100
+  damage: 20
+  moveSpeed: 3
+  attackCooldown: 2
+  physicalResist: 0.1
+  magicalResist: 0
+  attackKind: 0
+  damageType: 0
+  attackRange: 1
+  areaRadius: 2
+  arcAngle: 90
+  projectileSpeed: 9
+  preferredDistance: 0
+  retreatDistance: 0
+  summonData: {fileID: 0}
+  summonCount: 4
+  maxAliveSummons: 8
+  pointCost: 1
+  quotaReward: 50
